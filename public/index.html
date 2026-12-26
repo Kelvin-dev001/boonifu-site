@@ -100,6 +100,11 @@ nav{gap:18px}nav a.x{display:none}nav .logo{width:118px}
 .reel img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .reel figure::after{content:"";position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cpath d='M21 16.5v19a1.5 1.5 0 0 0 2.3 1.300l15-9.500a1.5 1.5 0 0 0 0-2.600l-15-9.500a1.5 1.5 0 0 0-2.3 1.300z' fill='%23000e25'/%3E%3C/svg%3E");transition:transform .3s}
 .reel:hover img{transform:scale(1.04)}.reel:hover figure::after{transform:scale(1.18)}
+.film{margin:clamp(56px,14vw,190px) 0 0;display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:20px clamp(16px,2.6vw,36px);align-items:end}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:clamp(16px,2vw,28px);background:var(--navy)}
+.film h3{font-size:clamp(24px,3vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+.film p{margin-top:8px;font-size:17px;line-height:1.4}
+@media(max-width:760px){.film{grid-template-columns:minmax(0,1fr)}}
 .reel h3{font-size:clamp(19px,2vw,26px);line-height:1.1;font-weight:800;letter-spacing:-.02em}
 .reel p{margin-top:6px;font-size:16px;line-height:1.4}
 @media(min-width:761px){.reel:nth-child(3n+2){margin-top:72px;margin-bottom:-72px}}
@@ -107,7 +112,7 @@ nav{gap:18px}nav a.x{display:none}nav .logo{width:118px}
 </style>
 <section class="work" id="work">
   <div class="wrap">
-    <div class="hd"><h2>Fresh off the timeline</h2><p>Ads, films and logo animations we have finished. Tap one to watch it on Instagram.</p></div>
+    <div class="hd"><h2>Fresh off the timeline</h2><p>Ads, films and logo animations we have finished. Tap a reel to watch it on Instagram, or play the explainer right here.</p></div>
     <div class="reels">
       <a class="reel" href="https://www.instagram.com/reel/DhXoTZyxVih/" target="_blank" rel="noopener"><figure><img src="reels/buscar.jpg" alt="Animated mother beside an empty red chair and a Christmas tree" width="427" height="760"></figure><h3>Who is the empty chair for?</h3><p>Christmas film for Buscar. An animated story about who is waiting at the other end.</p></a>
       <a class="reel" href="https://www.instagram.com/reel/DhZnZeTNwrT/" target="_blank" rel="noopener"><figure><img src="reels/kittens.jpg" alt="Four kittens in safety vests holding number cakes in the wrong order" width="427" height="760"></figure><h3>They had one job</h3><p>AI New Year ad for Nebsam Digital Solutions. No film crew, no real kittens.</p></a>
@@ -115,6 +120,10 @@ nav{gap:18px}nav a.x{display:none}nav .logo{width:118px}
       <a class="reel" href="https://www.instagram.com/reel/DhXpH8WROyd/" target="_blank" rel="noopener"><figure><img src="reels/christmas.jpg" alt="Golden 3D letters wishing a merry Christmas" width="427" height="760"></figure><h3>Still texting Merry Christmas?</h3><p>3D greeting for Nebsam Digital Solutions, to thank its clients.</p></a>
       <a class="reel" href="https://www.instagram.com/reel/DhUkKcCNw6C/" target="_blank" rel="noopener"><figure><img src="reels/intro.jpg" alt="The two Boonifu eyes on navy" width="427" height="760"></figure><h3>Your customers’ eyes</h3><p>Our own introduction, told by the two eyes in our logo.</p></a>
       <a class="reel" href="https://www.instagram.com/reel/DhUtHmZxNnW/" target="_blank" rel="noopener"><figure><img src="reels/logo.jpg" alt="The Boonifu logo with eyes for the two letter o’s" width="427" height="760"></figure><h3>Every piece rolls into place</h3><p>Logo animation for Boonifu.</p></a>
+    </div>
+    <div class="film">
+      <video controls playsinline preload="none" poster="films/nebsam-explainer.jpg" width="1280" height="720" aria-label="Nebsam Digital Solutions explainer video"><source src="films/nebsam-explainer.mp4" type="video/mp4"></video>
+      <div><h3>How to register a speed governor</h3><p>Explainer for Nebsam Digital Solutions. The whole process in a minute and a half.</p></div>
     </div>
   </div>
 </section>

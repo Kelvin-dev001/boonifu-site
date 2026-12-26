@@ -4,6 +4,7 @@ The one-page animated site for Boonifu Studios: animated ads, AI video ads and e
 
 - **The page, its words and its animations:** `public/index.html`
 - **Pictures for the reels:** `public/reels`
+- **Video that plays on the page:** `public/films`
 - **Animation library (GSAP and ScrollTrigger 3.13.0):** `public/vendor`
 - **Font:** `public/fonts`
 - **Vercel settings and redirects from old addresses:** `vercel.json`
